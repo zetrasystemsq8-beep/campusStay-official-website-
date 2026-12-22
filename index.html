@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampusStay | Find Student Accommodation Near Your School in Nigeria</title>
+<meta name="description" content="CampusStay connects Nigerian students directly with landlords for off-campus rooms and flats. See full costs, message landlords and view before you decide. Android beta.">
+<meta name="theme-color" content="#0A2457">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CampusStay">
+<meta property="og:locale" content="en_NG">
+<meta property="og:title" content="CampusStay | Find Your Space. Live Your Dreams.">
+<meta property="og:description" content="Find off-campus accommodation near your school and message landlords directly. Now in beta for Android.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230A2457'/%3E%3Cpath d='M14 36L32 21l18 15v15a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2z' fill='%23fff'/%3E%3Cpath d='M32 9l27 24-5.500 5L32 19 10.500 38 5 33z' fill='%231B63E6'/%3E%3Crect x='27.500' y='38' width='9' height='15' rx='2' fill='%231B63E6'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"CampusStay","operatingSystem":"Android","applicationCategory":"LifestyleApplication","description":"An Android app that connects Nigerian students directly with landlords for off-campus accommodation. Currently in beta.","downloadUrl":"https://github.com/zetrasystemsq8-beep/campusstay/releases/latest"}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="logo" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#0A2457"/><path d="M14 36L32 21l18 15v15a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2z" fill="#fff"/><path d="M32 9l27 24-5.5 5L32 19 10.5 38 5 33z" fill="#1B63E6"/><rect x="27.5" y="38" width="9" height="15" rx="2" fill="#1B63E6"/></symbol>
+<symbol id="house" viewBox="0 0 64 64"><path d="M14 36L32 21l18 15v15a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2z" fill="#fff"/><path d="M32 9l27 24-5.5 5L32 19 10.5 38 5 33z" fill="#1B63E6"/><rect x="27.5" y="38" width="9" height="15" rx="2" fill="#1B63E6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol>
+<symbol id="i-cash" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 11h16M8 20v-3M16 20v-3"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.2A7 7 0 0 1 19 9.8C19 14.8 12 21 12 21z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6 8-6s7 1.5 8 6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="i-reply" viewBox="0 0 24 24"><path d="M10 8L4 13l6 5v-3.5c5 0 8 1 10 4-.5-6-4-9.5-10-9.5z"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="CampusStay home"><svg aria-hidden="true"><use href="#logo"/></svg>CampusStay</a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#students">For students</a></li>
+      <li><a href="#landlords">For landlords</a></li>
+      <li><a href="#safety">Safety</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a class="btn btn-green" href="#download">Download</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Find Your Space. <em>Live Your Dreams.</em></h1>
+      <p class="promise">CampusStay connects you directly with landlords for rooms and flats near your school, with the full cost shown before you decide.</p>
+      <div class="cta">
+        <a class="btn btn-green btn-xl" href="#download"><svg fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-down"/></svg>Download for Android</a>
+        <a class="btn btn-line" href="#how">See how it works</a>
+      </div>
+      <p class="beta-note"><b>BETA</b><span>CampusStay is currently in beta. It is not on the Google Play Store yet, so you download it from this page.</span></p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <div class="disc"></div>
+      <svg class="house"><use href="#house"/></svg>
+      <span class="chip a"><i></i>No commission for landlords</span>
+      <span class="chip b"><i></i>Message landlords directly</span>
+      <span class="chip c"><i></i>Full costs shown</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2. HOW IT WORKS -->
+<section id="how">
+  <div class="wrap center">
+    <span class="eyebrow">How it works</span>
+    <h2>Three simple steps</h2>
+    <p class="lead">From searching to moving in, you stay in control.</p>
+    <div class="grid g3 three" style="text-align:left">
+      <article class="card step"><div class="num">1</div><h3>Find a place near your school</h3><p>Pick your school and see rooms and flats close to it.</p></article>
+      <article class="card step"><div class="num">2</div><h3>Message the landlord directly</h3><p>Ask your questions and arrange a viewing. There is no agent in between.</p></article>
+      <article class="card step"><div class="num">3</div><h3>View it and decide</h3><p>Go and see the place for yourself. Only decide after you have seen it.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- Screenshots (replace the dashed boxes with your own images) -->
+<section class="soft" id="look" aria-labelledby="look-h">
+  <div class="wrap center">
+    <span class="eyebrow">A look inside</span>
+    <h2 id="look-h">See the app</h2>
+    <div class="shots">
+      <!-- To replace a box: delete the <div class="ph"> line and put <img src="screenshot-1.jpg" alt="Describe the screen" width="360" height="640" loading="lazy"> in its place. -->
+      <figure class="shot"><div class="ph" role="img" aria-label="Placeholder for app screenshot 1">Screenshot 1</div><figcaption>Replace with a screenshot</figcaption></figure>
+      <figure class="shot"><div class="ph" role="img" aria-label="Placeholder for app screenshot 2">Screenshot 2</div><figcaption>Replace with a screenshot</figcaption></figure>
+      <figure class="shot"><div class="ph" role="img" aria-label="Placeholder for app screenshot 3">Screenshot 3</div><figcaption>Replace with a screenshot</figcaption></figure>
+      <figure class="shot"><div class="ph" role="img" aria-label="Placeholder for app screenshot 4">Screenshot 4</div><figcaption>Replace with a screenshot</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3. FOR STUDENTS -->
+<section id="students">
+  <div class="wrap">
+    <span class="eyebrow">For students</span>
+    <h2>Everything you need to choose with confidence</h2>
+    <p class="lead">Search by your school, compare places, and know the real cost before you go.</p>
+    <div class="grid g3">
+      <article class="card"><div class="ico"><svg><use href="#i-search"/></svg></div><h3>Search by school</h3><p>Universities, polytechnics and colleges across all 36 states and Abuja.</p></article>
+      <article class="card"><div class="ico"><svg><use href="#i-filter"/></svg></div><h3>Filters that matter</h3><p>Rent, room type, bedrooms, furnishing, facilities and walking time to school.</p></article>
+      <article class="card"><div class="ico"><svg><use href="#i-heart"/></svg></div><h3>Save and compare</h3><p>Save the places you like and compare them side by side.</p></article>
+      <article class="card"><div class="ico"><svg><use href="#i-map"/></svg></div><h3>Map view</h3><p>See the approximate area of each place on a map.</p></article>
+      <article class="card"><div class="ico g"><svg><use href="#i-cash"/></svg></div><h3>Full costs shown</h3><p>See the whole cost, including caution fee and service charge, not just the rent.</p></article>
+      <article class="card"><div class="ico"><svg><use href="#i-bus"/></svg></div><h3>Transport fares</h3><p>See what it costs to travel to your school.</p></article>
+      <article class="card"><div class="ico"><svg><use href="#i-star"/></svg></div><h3>Honest reviews</h3><p>Reviews come from students who actually viewed the place.</p></article>
+      <article class="card"><div class="ico"><svg><use href="#i-shield"/></svg></div><h3>Safety tips and scam warnings</h3><p>Learn how to stay safe and how to spot common tricks.</p></article>
+      <article class="card"><div class="ico"><svg><use href="#i-bell"/></svg></div><h3>Notifications</h3><p>Get alerts for new messages and viewing requests.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. FOR LANDLORDS -->
+<section class="soft" id="landlords">
+  <div class="wrap split">
+    <div>
+      <span class="badge">Free to list. No commission.</span>
+      <h2>For landlords: reach students looking near your property</h2>
+      <p class="lead">Listing on CampusStay is free, and we do not take a commission. A guided form helps you fill in your listing step by step, in plain language, with examples.</p>
+    </div>
+    <div class="panel">
+      <h3>What you can do</h3>
+      <ul class="feat">
+        <li><span class="ico"><svg><use href="#i-list"/></svg></span><div><b>Guided step-by-step form</b><span>Plain language with examples, so it is easy to complete.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-camera"/></svg></span><div><b>Upload photos</b><span>Show the rooms and surroundings.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-pin"/></svg></span><div><b>Pin your location on a map</b><span>Help students find you.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-cash"/></svg></span><div><b>Show costs and house rules</b><span>Be clear about what students will pay and what is expected.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-mic"/></svg></span><div><b>Voice typing</b><span>Speak instead of typing, if you prefer.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-chart"/></svg></span><div><b>Track your listing</b><span>See views, saves, enquiries and viewing requests.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-home"/></svg></span><div><b>Mark spaces left</b><span>Tell students how many spaces are still available.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-copy"/></svg></span><div><b>Copy a listing</b><span>Reuse a listing instead of starting again.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-reply"/></svg></span><div><b>Reply to reviews</b><span>Answer what students say.</span></div></li>
+        <li><span class="ico"><svg><use href="#i-bell"/></svg></span><div><b>Get alerts</b><span>Know when a student writes to you or asks for a viewing.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SAFETY AND TRUST -->
+<section id="safety">
+  <div class="wrap">
+    <span class="eyebrow">Safety and trust</span>
+    <h2>Built to help you stay safe</h2>
+    <p class="lead">Finding a home should not be scary. Here is how CampusStay helps protect students and landlords.</p>
+    <div class="safe">
+      <article class="card"><div class="ico g"><svg><use href="#i-check"/></svg></div><div><h3>Listings are reviewed</h3><p>Listings are reviewed before students see them.</p></div></article>
+      <article class="card"><div class="ico g"><svg><use href="#i-shield"/></svg></div><div><h3>The Verified badge</h3><p>A Verified badge means our team checked the landlord's documents. It is never a guarantee, so always view the place first.</p></div></article>
+      <article class="card"><div class="ico g"><svg><use href="#i-pin"/></svg></div><div><h3>Your exact address is protected</h3><p>The exact address is shared only after the landlord confirms a viewing.</p></div></article>
+      <article class="card"><div class="ico g"><svg><use href="#i-user"/></svg></div><div><h3>Phone numbers are private by default</h3><p>A phone number is shown only if the landlord chooses to show it.</p></div></article>
+      <article class="card"><div class="ico g"><svg><use href="#i-flag"/></svg></div><div><h3>Report and block</h3><p>Report a listing or person, or block someone, if something does not feel right.</p></div></article>
+      <article class="card"><div class="ico g"><svg><use href="#i-lock"/></svg></div><div><h3>ID documents stay private</h3><p>Identity documents are private and are not shown to other users.</p></div></article>
+    </div>
+    <p class="callout"><b>Stay careful.</b> Not every listing is verified. Always view a place in person, and never pay anyone before you have seen it and are sure it is real.</p>
+  </div>
+</section>
+
+<!-- 6. DOWNLOAD -->
+<section class="download" id="download">
+  <div class="wrap center">
+    <span class="eyebrow">Download</span>
+    <h2>Get CampusStay on your Android phone</h2>
+    <p class="lead">CampusStay is currently in <b>beta</b> and is <b>not yet on the Google Play Store</b>. You install it directly from this page. It takes about a minute.</p>
+
+    <div class="dl-box">
+      <div id="dl-android">
+        <a class="btn btn-green btn-xl" href="https://github.com/zetrasystemsq8-beep/campusstay/releases/latest/download/campusstay-arm64.apk" rel="noopener"><svg fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-down"/></svg>Download CampusStay for Android</a>
+        <p class="small"><a href="https://github.com/zetrasystemsq8-beep/campusstay/releases/latest/download/campusstay-arm32.apk" rel="noopener">Older phone? Get the 32-bit version</a></p>
+        <p class="small"><a href="https://github.com/zetrasystemsq8-beep/campusstay/releases/latest" rel="noopener">Release notes and all versions</a></p>
+      </div>
+
+      <div class="not-android" id="not-android" hidden>
+        <h3>Open this page on your Android phone</h3>
+        <p>CampusStay is an Android app. Scan this code with your Android phone to open this page there.</p>
+        <div id="qr"><canvas id="qr-canvas" width="240" height="240" role="img" aria-label="QR code that opens this page"></canvas></div>
+        <p class="url" id="page-url"></p>
+        <p class="small"><button class="btn btn-line" id="show-links" type="button" style="color:var(--blue);border-color:var(--blue);min-height:44px;padding:.5em 1.2em">I am on Android, show the download links</button></p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px">How to install</h3>
+    <ol class="steps">
+      <li><span>Tap the download button above.</span></li>
+      <li><span>When it finishes, tap <b>Open</b> in the download bar.</span></li>
+      <li><span>If asked, allow <b>Install unknown apps</b> for your browser.</span></li>
+      <li><span>If your phone shows a Play Protect warning, tap <b>More details</b>, then <b>Install anyway</b>.</span></li>
+      <li><span>Open CampusStay.</span></li>
+    </ol>
+    <p class="honest"><b>Please note:</b> CampusStay is in beta, so you may find mistakes, and some things may change. It is not on the Google Play Store yet. Only download it from this page, and never install it from a link sent by a stranger.</p>
+  </div>
+</section>
+
+<!-- 7. FAQ -->
+<section id="faq">
+  <div class="wrap center">
+    <span class="eyebrow">FAQ</span>
+    <h2>Questions people ask</h2>
+    <div class="faq" style="text-align:left">
+      <details><summary>Is it free?</summary><p>Downloading CampusStay is free. Landlords can list their places for free, and there is no commission.</p></details>
+      <details><summary>Which phones does it work on?</summary><p>CampusStay is for Android phones. The main download is for newer 64-bit phones. If it does not install on your phone, use the 32-bit version for older phones from the Download section.</p></details>
+      <details><summary>Why does my phone warn me when I install it?</summary><p>CampusStay is in beta and is not on the Google Play Store yet, so Android shows a warning for apps that come from outside the store. This is normal. When you see a Play Protect warning, tap "More details", then "Install anyway". Only do this for the file you downloaded from this page.</p></details>
+      <details><summary>How do I update the app?</summary><p>Because it is not on the Play Store yet, updates do not arrive by themselves. Come back to this page, download the latest version and install it. Android usually installs it over the old one. The release notes link in the Download section shows what is new.</p></details>
+      <details><summary>How do I delete my account?</summary><p>Contact us using the email or WhatsApp number in the Contact section and ask us to delete your account. Tell us the phone number or email you used to sign up.</p></details>
+      <details><summary>Is my data safe?</summary><p>We take your privacy seriously. Identity documents are private, exact addresses are shared only after a landlord confirms a viewing, and phone numbers are shown only if the landlord chooses. No app can promise perfect security, so never share your password, and never pay before you have seen a place. See our Privacy Policy for details.</p></details>
+      <details><summary>How do I report a problem?</summary><p>In the app, use the report tools to report a listing or a person, or to block someone. You can also contact us using the details in the Contact section.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CONTACT -->
+<section class="soft" id="contact">
+  <div class="wrap center">
+    <span class="eyebrow">Contact</span>
+    <h2>Talk to us</h2>
+    <p class="lead">Questions, feedback or a problem to report? We would like to hear from you.</p>
+    <div class="contact-grid">
+      <div class="card"><div class="ico"><svg><use href="#i-chat"/></svg></div><h3>Email</h3><p><a class="big ph" id="contact-email" href="#contact">your-email@example.com</a></p></div>
+      <div class="card"><div class="ico g"><svg><use href="#i-chat"/></svg></div><h3>WhatsApp</h3><p><a class="big ph" id="contact-wa" href="#contact">+234 000 000 0000</a></p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 9. FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <a class="brand" href="#top" aria-label="CampusStay home"><svg aria-hidden="true"><use href="#logo"/></svg>CampusStay</a>
+        <p style="margin-top:10px">Find Your Space. Live Your Dreams.</p>
+      </div>
+      <nav aria-label="Footer">
+        <!-- Replace # with the real page addresses when your Privacy and Terms pages are ready. -->
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#contact">Contact</a>
+        <a href="#download">Download</a>
+      </nav>
+    </div>
+    <div class="bottom">
+      <span>&copy; <span id="year">2026</span> CampusStay. Currently in beta.</span>
+      <span class="powered">Powered by Zetra Company</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
